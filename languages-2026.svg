@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="95" viewBox="0 0 428 95" font-family="Segoe UI, Ubuntu, Arial, sans-serif">
+<title>20 code file changes in public pull requests merged outside Sabdikay in 2026 through December 22. Each file is counted once per PR.</title>
+<rect x=".5" y=".5" width="427" height="94" rx="5" fill="#fff" stroke="#e4e2e2"/>
+<text x="20" y="30" fill="#2f80ed" font-size="17" font-weight="600">Code files in merged PRs</text>
+<text x="408" y="29" text-anchor="end" fill="#57606a" font-size="12">22 Dec 2026 · YTD</text>
+<path d="M20 48h271.6" stroke="#3178c6" stroke-width="8"/><path d="M291.6 48h97" stroke="#ffcc42" stroke-width="8"/><path d="M388.6 48H408" stroke="#478cbf" stroke-width="8"/>
+<g fill="#343d46" font-size="13"><circle cx="25" cy="72" r="5" fill="#3178c6"/><text x="36" y="77">TypeScript 70%</text><circle cx="166" cy="72" r="5" fill="#ffcc42"/><text x="177" y="77">Python 25%</text><circle cx="290" cy="72" r="5" fill="#478cbf"/><text x="301" y="77">GDScript 5%</text></g></svg>
